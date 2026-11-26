@@ -585,6 +585,24 @@ END:VALARM
 END:VEVENT
 
 BEGIN:VEVENT
+UID:zenit-cup-r1-8-a-2026
+DTSTART:20270302T190000
+DTEND:20270302T210000
+DTSTAMP:20261126T000000Z
+SEQUENCE:1
+STATUS:TENTATIVE
+SUMMARY:🏆 Динамо — Зенит
+DESCRIPTION:Кубок России 1/8 финала Пути РПЛ (ориентировочная дата)\n\nПодписывайся на «Не сплю» — авторский канал о «Зените»: https://t.me/NoSleepZenit
+LOCATION:ВТБ Арена, Москва
+URL:https://yandex.ru/maps/org/vtb_arena_tsentralny_stadion_dinamo_imeni_lva_yashina/1089774804?si=pxcj61f1uanugg10xa5eexxg8c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Матч через 1 час: 🏆 Динамо — Зенит
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
 UID:zenit-rpl-r19
 DTSTART:20270305T160000
 DTEND:20270305T180000
@@ -617,6 +635,25 @@ URL:https://yandex.ru/maps/org/arena_khimki/1114780101?si=pxcj61f1uanugg10xa5eex
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Матч через 1 час: ✈️ Родина — Зенит
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:zenit-cup-r1-8-b-2026
+DTSTART:20270316T190000
+DTEND:20270316T210000
+DTSTAMP:20261126T000000Z
+SEQUENCE:1
+STATUS:TENTATIVE
+SUMMARY:🏆 Зенит — Динамо
+DESCRIPTION:Кубок России 1/8 финала Пути РПЛ (ориентировочная дата)\n\nПодписывайся на «Не сплю» — авторский канал о «Зените»: https://t.me/NoSleepZenit
+LOCATION:Газпром Арена, Санкт-Петербург
+GEO:59.9727;30.2219
+URL:https://yandex.ru/maps/org/gazprom_arena/131568837112?si=pxcj61f1uanugg10xa5eexxg8c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Матч через 1 час: 🏆 Зенит — Динамо
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
