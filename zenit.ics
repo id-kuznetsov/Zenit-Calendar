@@ -566,6 +566,40 @@ END:VALARM
 END:VEVENT
 
 BEGIN:VEVENT
+UID:zenit-winter-cup-krasnodar-2027
+DTSTART;TZID=Europe/Moscow:20270204T193000
+DTEND;TZID=Europe/Moscow:20270204T213000
+DTSTAMP:20261222T120000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+SUMMARY:📺 Зенит — Краснодар
+DESCRIPTION:WINLINE Зимний кубок РПЛ. Групповой этап.\n\nПодписывайся на «Не сплю» — авторский канал о «Зените»: https://t.me/NoSleepZenit
+LOCATION:Абу-Даби
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Матч через 1 час: 📺 Зенит — Краснодар
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:zenit-winter-cup-lokomotiv-2027
+DTSTART;TZID=Europe/Moscow:20270207T200000
+DTEND;TZID=Europe/Moscow:20270207T220000
+DTSTAMP:20261222T120000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+SUMMARY:📺 Локомотив — Зенит
+DESCRIPTION:WINLINE Зимний кубок РПЛ. Групповой этап.\n\nПодписывайся на «Не сплю» — авторский канал о «Зените»: https://t.me/NoSleepZenit
+LOCATION:Абу-Даби
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Матч через 1 час: 📺 Локомотив — Зенит
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
 UID:zenit-rpl-r18
 DTSTART;TZID=Europe/Moscow:20270228T171500
 DTEND;TZID=Europe/Moscow:20270228T191500
